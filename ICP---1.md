@@ -8,5 +8,7 @@ Q2 demonstrated how to take user input for a string and then remove the last two
 
 Q3 demonstrated how to take in user input for a string and replaces any occurrence of 'python' with 'pythons'
 
+Panopto link - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=86808079-7883-4609-bfc8-abd6001b8bab
+
 
 ![image_1](https://github.com/Daylanq10/Python-DL_2020/blob/master/DL%20Lesson%201.1/lesson%201.1.jpg)

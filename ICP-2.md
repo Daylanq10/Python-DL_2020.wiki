@@ -5,3 +5,5 @@ With question 1 we created a function that asked for how many inputs the user wa
 With question 2 we took in a string into a function and created a new string that took every second character from the original string and then output the new string.
 
 With question 3 we created a function that took input from a txt file and placed its contents into a list as individual words.  The individual words were then looped through to determine if there were multiples of each word and the results were placed into a dictionary. The dictionary was then used to output the results of the counted words to the original file along with its original contents.
+
+![image_1](https://github.com/Daylanq10/Python-DL_2020/blob/master/DL%20Lesson%201.2/Python-DL_1.2_Output%20.jpg)

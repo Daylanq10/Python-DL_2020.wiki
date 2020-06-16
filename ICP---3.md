@@ -4,4 +4,6 @@ For ICP - 3 we used classes and inheritance and then moved to different Python m
 
 ![image-1](https://github.com/Daylanq10/Python-DL_2020/blob/master/DL%20Lesson%202.1/employee.jpg)
 
-2. For the second problem we had to use 
+2. For the second problem we had to use BeautifulSoup to web scrape from a wiki page about deep learning.  We used BeautifulSoup to access the html file of the page and extract contents such as the title and links within the page.  From there we places the found links on the page into a list, and used that list to output the links onto a text file.
+
+![image-2](https://github.com/Daylanq10/Python-DL_2020/blob/master/DL%20Lesson%202.1/web_scrape.jpg)

@@ -1,5 +1,7 @@
 For ICP-4 we learned the basics of machine learning and looked at different supervised classification algorithms
 
+VIDEO - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=038d3715-bafa-462b-99a4-abdf003232c3
+
 1. For the first problem we looked at data from passengers on the Titanic.  With the information we were given a preprocessed file that took care of null values in the csv file and mapped women in the csv to 1 and men to 0.  From that we were to create a py file that checked the correlation of the columns of 'Survived' and 'Sex'.  My correlation came out to 0.54 which indicates high correlation between the 'Survived' and 'Sex' columns.  It indicated that women were more likely to survive than men.
 
 2.  For the second problem we had to implement the Naive Bayes method to a preprocessed file of contents in glass that determined the type.  Using the nb method in python we had to import from sklearn and pandas.  We used pandas to read data from the csv file, then we split the data where I chose to use 80% for the training portion to ensure more accurate results.  From that I trained the train file which statistically calculated the probabilities and created the overall probabilities with the type as the target.  From there I gave the results and it was 56.14% accurate and printed the classification report.

@@ -8,4 +8,6 @@ video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fc2b59d8-ce
 
 ![image_2](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%203.1/UpdatedGarage%20copy.jpg)
 
+![image_3](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%203.1/Boxes%20copy.jpg)
+
 2. 

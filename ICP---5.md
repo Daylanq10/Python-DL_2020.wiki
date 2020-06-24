@@ -10,4 +10,6 @@ video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fc2b59d8-ce
 
 ![image_3](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%203.1/Boxes%20copy.jpg)
 
-2. 
+2. For problem 2 we had to create multiple regression for the 'Wine Quality' dataset with 'quality' as the target.  I began by checking for NULL values and getting rid of them. After that I determined the top 3 most correlated data with the 'quality' data.  From there I dropped the rest of the data that was determined not as useful as the top 3 and proceeded to train the data with 'quality'.  Once trained I found the coefficients and r^2 value along with the RSME and determined that the variance in the target was not meaningfully expressed by the chosen data.
+
+![image_4](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%203.1/regression%20copy.jpg)

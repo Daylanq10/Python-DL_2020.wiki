@@ -13,3 +13,5 @@ Bonus – 1.	I applied the kmeans algorithm to the dataset and then calculated m
 Bonus – 2.	In the application of graphing the pca data It looked similar to the graph of my scaled value.  However, the data was skewed more into the negative area and more rounded and less linear.
 
 ![image_1](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%203.2/Graphs.png)
+
+![image_2](https://github.com/Daylanq10/Python-DL_2020/blob/a3b972df2b435318e7d76b73a64261a0a6da2bc7/ICP%20-%203.2/Output-3.2.png)

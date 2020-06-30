@@ -4,4 +4,6 @@ For ICP-6 we learned basic NLP techniques in Python.
 
 ![image_1](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%204.1/vectoriztion%20copy.jpg)
 
+![image_2](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%204.1/bigram%20copy.jpg)
+
 2.  The second problem involves us using beautiful soup to extract the text from a wiki page.  From that I saved its contents to 'input.txt' and then used the text file to create a string of its contents.  I then tokenized the string (separated each word), then used Part of Speech to look at the structure, used stemming and lemmatization to find like words (lemmatization was more effective), found the trigram which places a word with its surrounding words, then used Name Entity Recognition which basically finds all nouns of the string.

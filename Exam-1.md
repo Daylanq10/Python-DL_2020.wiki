@@ -1,7 +1,16 @@
 # REPORT
 
 ## INTRODUCTION
-This project was a group collaboration over Machine Learning modules in Python consisting of group members Anh Nguyen, Anshit Saxena, Srichakradhar Nagireddy, Daylan Quinn, and Omer Khan.  
+This project was a group collaboration over Machine Learning modules in Python.
+
+| Team Members |
+| ------------ |
+| Anh Nguyen |
+| Daylan Quinn |
+| Omer Khan |
+| Anshit Saxena |
+| Srichakradhar Nagireddy |
+
 
 ## OBJECTIVES
 The first objective consisted of dataset manipulation and a supervised method classification of our choice.
@@ -45,7 +54,7 @@ The unbalanced would affect the accuracy of classifying the minor group since th
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/createnewdata.png)
 
-![]https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
+![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/score.png)
 
 ![](https://github.com/abndnc/CS5590-Python-DeepLearning/blob/master/Lab1/pictures/confusionmatrix.png)
 
@@ -103,23 +112,16 @@ Both are a part of scikit-learn, a machine learning library for python.
 ### For the purpose of classification I used two models - Multinomial Naive Bayes and SVM (Linear, Polynomial and Sigmoid)
 | | With CountVectorizer | With TFIDFVectorizer |
 | ------ | ------ | ------ |
-| MultinomialNB | 0.9757847533632287 | 0.968609865470852 | 
-| Linear SVM | 0.9820627802690582 | 0.9802690582959641 | 
-| Poly SVM | 0.9408071748878923 | 0.9399103139013453 |
-| Sigmoid SVM | 0.9802690582959641 | 0.97847533632287 |
+| **MultinomialNB** | 0.9757847533632287 | 0.968609865470852 | 
+| **Linear SVM** | 0.9820627802690582 | 0.9802690582959641 | 
+| **Poly SVM** | 0.9408071748878923 | 0.9399103139013453 |
+| **Sigmoid SVM** | 0.9802690582959641 | 0.97847533632287 |
 ### Observations - For this particular data set
 * CountVectorizer performed better across all the models than TFIDFVectorizer
 * SVM performed better than Multinomial Naive Bayes
 * Linear SVM performed best
 
 ### Video Link for Q4 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c5d8a045-7af1-462b-a01a-abf0010361f4
-
-
-
-
-
-
-
 
 # Q5
 Pick any dataset online for the classification problem which includes both numeric and non-numeric features.
@@ -193,5 +195,7 @@ It's called **Gaussian NB** because it assumes the distribution of likelihood of
 kNN classified an object by a majority vote of the object's neighbours, in the space of input parameters. The object is assigned to the class which is most common among its k (an integer specified by human) nearest neighbour. It is a non-parametric, lazy algorithm. It's non-parametric since it does not make any assumption on data distribution (the data does not have to be normally distributed). It is lazy since it does not really learn any model and make generalization of the data (It does not train some parameters of some function where input X gives output y).<br>
 
 ![kNN](https://anniepyim.github.io/kaggle_images/kNN.png)
+
+
 
 

@@ -78,7 +78,71 @@ c. The clustering results indicate that the data was split well among 5 clustere
 
 ![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Python_Exam-1/Exam-code1.jpg)
 
-### Video for Q2 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7305954-3015-409d-8109-abf000f5515e
+### Video for Q2 - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a7305954-3015-409d-810
+9-abf000f5515e
+
+# Question 3
+
+### Dataset
+[Click here](https://umkc.app.box.com/s/de9bdscv3ys9ff1sjogbfzppzy1o477a) to download dataset. 
+
+The data file is a CSV titled 'Weather' which contains 96453 rows of data and includes the following columns: 
+
+**'Formatted Date':** a date column which contains date and time in the format yyyy-mm-dd hh:mm:ss.ms +0000
+
+**'Summary':** summary of the cloudiness
+
+**'Precip Type':** rain or no rain
+
+**'Temperature (C)':** float value
+
+**'Apparent Temperature (C)':** float value
+
+**'Humidity':** float value
+
+**'Wind Speed (km/h)':** float value
+
+**'Wind Bearing (degrees)':** float value
+
+**'Visibility (km)':** float value
+
+**'Loud Cover':** float value
+
+**'Pressure (millibars)':** float value
+
+**'Daily Summary':** string that contains a short summary for weather
+
+### Data analysis and model prediction
+Source code can be found [here](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Source/Project_Exam_1/ProjectExam1_Question3.ipynb)
+
+
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_1.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_2.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_3.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_4.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_5.PNG)
+
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_6.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_7.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_8.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_9.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_10.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_11.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_12.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_13.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_14.PNG)
+
+## Creating scatter plots for the data
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_15.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_16.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_17.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_18.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_19.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_20.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_21.PNG) 
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_23.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_24.PNG)
+![](https://github.com/oklodhi/CS490PythonDeepLearning/blob/master/Documentation/Project_Exam_1/Exam1_Q3_25.PNG)
 
 
 # Q4 
@@ -137,16 +201,16 @@ c. Try SVM with linear and non-linear kernels and report which one gives better 
 
 This dataset is about past loans. The Loan_train.csv data set includes details of 346 customers whose loans are already paid off or defaulted.
  
-It includes following fields:
-Field : Description
-Loan_status : Whether a loan is paid off on in collection (Categorical)
-Principal : Basic principal loan amount at the (Numeric)
-Terms : Origination terms which can be weekly (7 days), biweekly, and monthly payoff schedule (Categorical)
-Effective_date : When the loan got originated and took effects (Date: Non-Numeric)
-Due_date : Since it’s one-time payoff schedule, each loan has one single due date (Date: Non-Numeric)
-Age : Age of applicant (Numeric)
-Education : Education of applicant (Categorical)
-Gender : The gender of applicant (Categorical)
+t includes following fields:
+* Field : Description
+* Loan_status : Whether a loan is paid off on in collection (Categorical)
+* Principal : Basic principal loan amount at the (Numeric)
+* Terms : Origination terms which can be weekly (7 days), biweekly, and monthly payoff schedule (Categorical)
+* Effective_date : When the loan got originated and took effects (Date: Non-Numeric)
+* Due_date : Since it’s one-time payoff schedule, each loan has one single due date (Date: Non-Numeric)
+* Age : Age of applicant (Numeric)
+* Education : Education of applicant (Categorical)
+* Gender : The gender of applicant (Categorical)
 
 ### Exploratory Data Analysis (EDA)
 Let’s see how many of each class is in our data set

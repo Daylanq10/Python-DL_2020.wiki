@@ -6,13 +6,13 @@ video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=488af339-13
 
 ![img1](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%206.1/10_Q1%20copy.jpg)
 
-![img2](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%206.1/10_Q2-Graphs%20copy.jpg)
+![img2](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%206.1/10_Q1-Graphs%20copy.jpg)
 
 2. For the second problem we were told to add an embedding layer to the code from the first problem and see if it improved anything.  I feel like I had some sort of error or maybe it was Keras overfitting but in the non embedded version I had great training accuracy and loss results, but terrible testing accuracy and loss results.  In the embedded data, the training and testing accuracy was not as ideal as it was in the non embedded data, but the testing accuracy and loss we're a lot better.
 
 ![img3](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%206.1/10_Q2%20copy.jpg)
 
-![img4](hhttps://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%206.1/10_Q2-Graphs%20copy.jpg)
+![img4](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%206.1/10_Q2-Graphs%20copy.jpg)
 
 3. In the third problem we were to apply the code we were given on the 20_newsgroups we previously used.  The results were decent as the accuracy was decent, but the loss was a little more than I wanted.
 

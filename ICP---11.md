@@ -1,4 +1,4 @@
-For our 4 lesson in Deep Learning, we discussed image classification with CNN
+For our lesson 4 in Deep Learning, we discussed image classification with CNN
 
 video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7bd3127e-993b-4be3-a990-abfb0049a37e
 

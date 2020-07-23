@@ -1,6 +1,6 @@
 For this lesson we learned about the types and applications of Autoencoder
 
-video - 
+video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e32d2269-8fc1-451e-8fe5-ac0101216fa0
 
 We were given a py file that implemented auto encoder on a file of images of clothes, throughout the entire ICP I used the same image for comparison
 

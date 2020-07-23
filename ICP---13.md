@@ -2,13 +2,15 @@ For this lesson we learned about the types and applications of Autoencoder
 
 video - 
 
-<a href="url"><img src="https://github.com/Daylanq10/Web-Mobile_2020/blob/master/Documentation/mobile-4/Mobile_4-image.jpg" width="45%" ></a>
-
 We were given a py file that implemented auto encoder on a file of images of clothes, throughout the entire ICP I used the same image for comparison
 
 1. For the first problem we were told to add one layer to the auto encoder. With the hidden layer added, the accuracy improved a little and the loss was a little lower.
 
 ![img1](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%207.2/1.w_layers%20copy.jpg)
+
+For comparison of accuracy and loss, here is the denoised files information below
+
+![img 19](https://github.com/Daylanq10/Python-DL_2020/blob/master/ICP%20-%207.2/2.denoise%20copy.jpg)
 
 2. For the second problem we were to conduct a prediction on the test data and then visualize, then visualize the reconstructed data, all using Matplotlib.  Once done I could see that the reconstructed image data was a little more generalized and more usable for the system than the original test data.
 

@@ -57,8 +57,7 @@ MODEL SUMMARY
 ![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Exam_2.1/model_summary.png)
 
 PREDICTIONS
-![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Exam_2.1/predictions.png
-)
+![](https://github.com/Daylanq10/Python-DL_2020/blob/master/Exam_2.1/predictions.png)
 
 Video - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ff042cd9-1b2b-4c5c-9ec6-ac0700e41f54
 
